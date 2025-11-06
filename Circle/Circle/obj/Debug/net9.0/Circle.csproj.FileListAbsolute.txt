@@ -1,0 +1,14 @@
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.GeneratedMSBuildEditorConfig.editorconfig
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.AssemblyInfoInputs.cache
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.AssemblyInfo.cs
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.csproj.CoreCompileInputs.cache
+E:\Web Development\Circle\Circle\bin\Debug\net9.0\Circle.exe
+E:\Web Development\Circle\Circle\bin\Debug\net9.0\Circle.deps.json
+E:\Web Development\Circle\Circle\bin\Debug\net9.0\Circle.runtimeconfig.json
+E:\Web Development\Circle\Circle\bin\Debug\net9.0\Circle.dll
+E:\Web Development\Circle\Circle\bin\Debug\net9.0\Circle.pdb
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.dll
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\refint\Circle.dll
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.pdb
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\Circle.genruntimeconfig.cache
+E:\Web Development\Circle\Circle\obj\Debug\net9.0\ref\Circle.dll

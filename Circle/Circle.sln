@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Circle", "Circle\Circle.csproj", "{DB358F2A-8B0B-42E8-A595-C2139118732E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB358F2A-8B0B-42E8-A595-C2139118732E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB358F2A-8B0B-42E8-A595-C2139118732E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB358F2A-8B0B-42E8-A595-C2139118732E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB358F2A-8B0B-42E8-A595-C2139118732E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {330C207B-312A-49CD-8467-31E0E41EAE78}
+	EndGlobalSection
+EndGlobal

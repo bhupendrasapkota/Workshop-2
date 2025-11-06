@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Web Development\\WeekOneWorkshop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E516854D-0737-4093-867B-5568569652DF}|WeekOneWorkshop\\WeekOneWorkshop.csproj|e:\\web development\\weekoneworkshop\\weekoneworkshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E516854D-0737-4093-867B-5568569652DF}|WeekOneWorkshop\\WeekOneWorkshop.csproj|solutionrelative:weekoneworkshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Web Development\\WeekOneWorkshop\\WeekOneWorkshop\\Program.cs",
+              "RelativeDocumentMoniker": "WeekOneWorkshop\\Program.cs",
+              "ToolTip": "E:\\Web Development\\WeekOneWorkshop\\WeekOneWorkshop\\Program.cs",
+              "RelativeToolTip": "WeekOneWorkshop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:50:45.794Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

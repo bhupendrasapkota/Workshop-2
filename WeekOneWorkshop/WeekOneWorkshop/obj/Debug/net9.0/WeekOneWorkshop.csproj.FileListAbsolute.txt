@@ -1,0 +1,14 @@
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\bin\Debug\net9.0\WeekOneWorkshop.exe
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\bin\Debug\net9.0\WeekOneWorkshop.deps.json
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\bin\Debug\net9.0\WeekOneWorkshop.runtimeconfig.json
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\bin\Debug\net9.0\WeekOneWorkshop.dll
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\bin\Debug\net9.0\WeekOneWorkshop.pdb
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.GeneratedMSBuildEditorConfig.editorconfig
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.AssemblyInfoInputs.cache
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.AssemblyInfo.cs
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.csproj.CoreCompileInputs.cache
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.dll
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\refint\WeekOneWorkshop.dll
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.pdb
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\WeekOneWorkshop.genruntimeconfig.cache
+E:\Web Development\WeekOneWorkshop\WeekOneWorkshop\obj\Debug\net9.0\ref\WeekOneWorkshop.dll
